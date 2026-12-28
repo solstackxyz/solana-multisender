@@ -86,7 +86,7 @@ If a run stops halfway (network trouble, not enough SOL), run the same command a
 ## Costs
 
 - **Network fee:** 0.000005 SOL per transaction, plus any priority fee you set.
-- **Rent for new token accounts:** each recipient without a token account for your mint needs one, and the sender pays its rent. That's about 0.0015 SOL for an SPL Token account; Token-2022 accounts with extensions cost a little more. The script prints the exact total before sending.
+- **Rent for new token accounts:** each recipient without a token account for your mint needs one, and the sender pays its rent. That's about 0.00075 SOL for an SPL Token account since the rent cut of 9 December 2026; Token-2022 accounts with extensions cost a little more. The script prints the exact total before sending.
 - **This script itself is free.**
 
 ## Limits
